@@ -1,0 +1,113 @@
+# Ignore everything by default
+*
+!.gitignore
+!README.md
+!start_voice_service.bat
+!docs/
+!personal_memory_organizer/
+!voice_service/
+
+# Except for specific files in subdirectories
+# Whitelist files we want to track in each directory
+!*.dart
+!*.yaml
+!*.yml
+!*.json
+!*.md
+!*.bat
+!*.gradle.kts
+!*.gradle
+!*.properties
+!*.kt
+!*.xml
+!*.plist
+!*.swift
+!*.h
+!*.cpp
+!*.c
+!*.py
+!*.html
+!*.css
+!*.js
+!*.ts
+!*.tsx
+!*.jsx
+!*.txt
+!build.gradle.kts
+!settings.gradle.kts
+!gradlew
+!gradlew.bat
+!CMakeLists.txt
+!Podfile
+!Gemfile
+!.gitkeep
+
+# Specific Flutter/Dart ignores
+personal_memory_organizer/.flutter-plugins
+personal_memory_organizer/.flutter-plugins-dependencies
+personal_memory_organizer/.packages
+personal_memory_organizer/.dart_tool/
+personal_memory_organizer/pubspec.lock
+personal_memory_organizer/build/
+personal_memory_organizer/android/app/build/
+personal_memory_organizer/android/.gradle/
+personal_memory_organizer/ios/Pods/
+personal_memory_organizer/ios/Flutter/
+personal_memory_organizer/ios/Podfile.lock
+personal_memory_organizer/windows/flutter/ephemeral/
+personal_memory_organizer/linux/flutter/ephemeral/
+personal_memory_organizer/macos/Pods/
+personal_memory_organizer/macos/Podfile.lock
+personal_memory_organizer/.vscode/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+.hypothesis/
+.mypy_cache/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Logs
+*.log
+logs/
+voice_service.log
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# Temporary files
+*.tmp
+*.temp
